@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+venv_xgb/
+env/
+.env
+node_modules/
+.ipynb_checkpoints/
+.DS_Store
+*.db
